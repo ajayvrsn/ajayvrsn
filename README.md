@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td valign="top"><img src="./assets/your-photo-animated.gif" width="420" alt="Ajay Varsan's portrait assembling from colorful star-shaped pixels" /></td>
-<td valign="top"><img src="./stats.svg" width="420" alt="About Ajay: AI/ML and full-stack developer building practical software and exploring AI-powered tools" /></td>
+<td valign="top"><img src="./stats.svg" width="420" alt="Ajay's AI/ML and full-stack development profile and all-time GitHub contribution total" /></td>
 </tr>
 </table>
 

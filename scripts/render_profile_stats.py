@@ -230,34 +230,41 @@ def render_heatmap(
     return "".join(parts)
 
 
-def render_profile_card() -> str:
+def render_profile_card(total_contributions: int) -> str:
     parts = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" '
         'viewBox="0 0 420 420" role="img" aria-labelledby="title description">',
         "<title id=\"title\">About Ajay Varsan</title>",
-        '<desc id="description">AI and full-stack developer building practical software and exploring AI-powered tools.</desc>',
+        '<desc id="description">AI and full-stack developer building practical software and exploring AI-powered tools. '
+        f'{total_contributions:,} GitHub contributions since joining.</desc>',
         '<rect width="420" height="420" rx="12" fill="#0A192F" stroke="#1F3A5F" />',
-        '<text x="30" y="54" fill="#69F0A0" font-family="Consolas, monospace" '
+        '<text x="30" y="48" fill="#69F0A0" font-family="Consolas, monospace" '
         'font-size="19" font-weight="bold">ajay@github ~ $ whoami</text>',
-        '<text x="30" y="91" fill="#D1D5DB" font-family="Arial, sans-serif" '
+        '<text x="30" y="80" fill="#D1D5DB" font-family="Arial, sans-serif" '
         'font-size="16">AI / ML Engineer | Full-stack Developer</text>',
-        '<line x1="30" y1="121" x2="390" y2="121" stroke="#1F3A5F" />',
-        '<text x="30" y="157" fill="#69F0A0" font-family="Arial, sans-serif" '
+        '<line x1="30" y1="104" x2="390" y2="104" stroke="#1F3A5F" />',
+        '<text x="30" y="135" fill="#69F0A0" font-family="Arial, sans-serif" '
         'font-size="12" font-weight="bold">WHAT I BUILD</text>',
-        '<text x="30" y="183" fill="#D1D5DB" font-family="Arial, sans-serif" '
+        '<text x="30" y="159" fill="#D1D5DB" font-family="Arial, sans-serif" '
         'font-size="14">Practical software, from AI-powered apps to</text>',
-        '<text x="30" y="205" fill="#D1D5DB" font-family="Arial, sans-serif" '
+        '<text x="30" y="180" fill="#D1D5DB" font-family="Arial, sans-serif" '
         'font-size="14">full-stack products and developer tools.</text>',
-        '<text x="30" y="251" fill="#69F0A0" font-family="Arial, sans-serif" '
+        '<text x="30" y="216" fill="#69F0A0" font-family="Arial, sans-serif" '
         'font-size="12" font-weight="bold">CURRENT CURIOSITIES</text>',
-        '<text x="30" y="277" fill="#D1D5DB" font-family="Arial, sans-serif" '
+        '<text x="30" y="240" fill="#D1D5DB" font-family="Arial, sans-serif" '
         'font-size="14">Generative AI · RAG · thoughtful product design</text>',
-        '<text x="30" y="323" fill="#69F0A0" font-family="Arial, sans-serif" '
+        '<text x="30" y="276" fill="#69F0A0" font-family="Arial, sans-serif" '
         'font-size="12" font-weight="bold">HOW I LEARN</text>',
-        '<text x="30" y="349" fill="#D1D5DB" font-family="Arial, sans-serif" '
+        '<text x="30" y="300" fill="#D1D5DB" font-family="Arial, sans-serif" '
         'font-size="14">By experimenting, solving real problems, and</text>',
-        '<text x="30" y="371" fill="#D1D5DB" font-family="Arial, sans-serif" '
+        '<text x="30" y="321" fill="#D1D5DB" font-family="Arial, sans-serif" '
         'font-size="14">sharing what I discover along the way.</text>',
+        '<line x1="30" y1="348" x2="390" y2="348" stroke="#1F3A5F" />',
+        '<text x="30" y="388" fill="#69F0A0" font-family="Arial, sans-serif" '
+        'font-size="12" font-weight="bold">TOTAL CONTRIBUTIONS (ALL TIME)</text>',
+        '<text x="390" y="391" text-anchor="end" fill="#69F0A0" '
+        'font-family="Consolas, monospace" font-size="22" font-weight="bold">'
+        f'{total_contributions:,}</text>',
     ]
     parts.append("</svg>")
     return "".join(parts)
@@ -265,6 +272,7 @@ def render_profile_card() -> str:
 
 def main() -> None:
     days = load_days()
+    total_contributions = sum(int(day["count"]) for day in days)
     cutoff = date.today() - timedelta(days=364)
     heatmap_days = [
         day
@@ -280,7 +288,7 @@ def main() -> None:
     PACMAN_FILE.write_text(
         render_heatmap(heatmap_days, heatmap_total, pacman=True), encoding="utf-8"
     )
-    STATS_FILE.write_text(render_profile_card(), encoding="utf-8")
+    STATS_FILE.write_text(render_profile_card(total_contributions), encoding="utf-8")
     print(f"Rendered {HEATMAP_FILE}, {PACMAN_FILE}, and {STATS_FILE}")
 
 
