@@ -2,7 +2,7 @@ import json
 import re
 import sys
 import time
-from datetime import date, datetime
+from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlencode
@@ -11,6 +11,8 @@ from urllib.request import Request, urlopen
 
 
 USERNAME = "ajayvrsn"
+# The account creation date is fixed. Avoid a rate-limited API lookup on every run.
+ACCOUNT_CREATED = date(2022, 8, 12)
 OUTPUT = Path("data/contributions.json")
 MAX_REQUEST_ATTEMPTS = 4
 RETRYABLE_HTTP_CODES = {429, 500, 502, 503, 504}
@@ -111,27 +113,11 @@ def fetch_contributions(start: date, end: date) -> list[dict[str, int | str]]:
     return days
 
 
-def account_created_date() -> date:
-    request = Request(
-        f"https://api.github.com/users/{USERNAME}",
-        headers={
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "profile-readme-contribution-calendar",
-        },
-    )
-    user = json.loads(read_url(request))
-    created_at = user.get("created_at")
-    if not isinstance(created_at, str):
-        raise ValueError(f"GitHub did not return an account creation date for {USERNAME}")
-    return datetime.fromisoformat(created_at.replace("Z", "+00:00")).date()
-
-
 def main() -> None:
     today = date.today()
-    created = account_created_date()
     days = []
-    for year in range(created.year, today.year + 1):
-        start = max(date(year, 1, 1), created)
+    for year in range(ACCOUNT_CREATED.year, today.year + 1):
+        start = max(date(year, 1, 1), ACCOUNT_CREATED)
         end = min(date(year, 12, 31), today)
         days.extend(fetch_contributions(start, end))
 

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 152 132" width="152" height="132">
+  <title>Document Q&amp;A · Searching a stack of pages</title>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse" x="12" y="2">
+      <path d="M0 16V0H16" fill="none" stroke="#1a405b"/>
+    </pattern>
+    <path id="page" d="M16 55 82 22 130 46 64 79Z"/>
+  </defs>
+  <rect width="152" height="132" fill="#08192e"/>
+  <rect width="152" height="132" fill="url(#grid)"/>
+  <g stroke-linejoin="round" stroke-width="1.6">
+    <path stroke="#6088c8" stroke-dasharray="3 4" d="M16 35V110M64 60V126M130 24V96"/>
+    <use xlink:href="#page" y="36" fill="#0b2445" stroke="#558dff"/>
+    <use xlink:href="#page" y="24" fill="#0b2445" stroke="#569dff"/>
+    <use xlink:href="#page" y="12" fill="#0b2445" stroke="#60c7ff"/>
+    <use xlink:href="#page" fill="#092c41" stroke="#73f3bf"/>
+    <path fill="none" stroke="#58ceeb" stroke-width="2.5" d="m36 55 38-19M44 59l46-23M52 63l46-23M60 67l20-10"/>
+    <g transform="rotate(-42 106 42)" stroke="#73f3bf">
+      <path fill="#0a3543" d="M102 65H110V96H102Z"/>
+      <circle cx="106" cy="42" r="24" fill="#08192e" fill-opacity=".85"/>
+      <circle cx="106" cy="42" r="19" fill="none"/>
+      <path transform="rotate(42 106 42)" stroke-width="3" d="M96 42H116M106 32V52"/>
+    </g>
+  </g>
+</svg>

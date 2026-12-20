@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 132" width="152" height="132">
+  <title>Vectr · Kanban board</title>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse" x="12" y="2">
+      <path d="M0 16V0H16" fill="none" stroke="#1a405b"/>
+    </pattern>
+  </defs>
+  <rect width="152" height="132" fill="#08192e"/>
+  <rect width="152" height="132" fill="url(#grid)"/>
+  <g fill="none" stroke-linejoin="round" stroke-width="1.6">
+    <path stroke="#6088c8" stroke-dasharray="3 4" d="M12 93 140 29M12 109 140 45M76 10V122"/>
+    <g transform="matrix(1 -.43 0 1 24 58)" stroke="#558dff">
+      <path d="M0 0H90V64H0ZM0 0 12 12M90 0l12 12M90 64l12 12M0 64l12 12"/>
+      <path d="M6 6H96V70H6Z"/>
+      <g transform="translate(12 12)">
+        <path fill="#092a40" stroke="#7af5c0" d="M0 0H90V64H0Z"/>
+        <path stroke="#42accb" d="M0 12H90M30 12V64M60 12V64"/>
+        <path stroke="#7af5c0" stroke-width="3" d="M6 6h3m3 0h3m3 0h3"/>
+        <path stroke="#58caff" fill="#104164" d="M6 19h18v16H6ZM6 41h18v10H6ZM36 19h18v10H36ZM36 35h18v16H36Z"/>
+        <path stroke="#7af5c0" fill="#104949" d="M66 19h18v23H66Z"/>
+        <path stroke="#7af5c0" stroke-width="2" d="m70 30 4 4 7-8"/>
+      </g>
+    </g>
+  </g>
+</svg>

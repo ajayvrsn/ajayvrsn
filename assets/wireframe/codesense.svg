@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 132" width="152" height="132">
+  <title>CodeSense AI · Side-by-side code review</title>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse" x="12" y="2">
+      <path d="M0 16V0H16" fill="none" stroke="#1a405b"/>
+    </pattern>
+  </defs>
+  <rect width="152" height="132" fill="#08192e"/>
+  <rect width="152" height="132" fill="url(#grid)"/>
+  <g fill="none" stroke-linejoin="round" stroke-width="1.6">
+    <path stroke="#6088c8" stroke-dasharray="3 4" d="M10 94 76 127 142 94M76 8V130"/>
+    <g transform="matrix(1 .5 0 1 20 18)" stroke="#609fff">
+      <path fill="#0b2445" d="M0 0H50V72H0ZM0 12H50"/>
+      <path d="M0 0 6-6H56V66L50 72M50 0l6-6"/>
+      <path stroke-width="3" d="M6 6h3m3 0h3m3 0h3M8 22h22M14 30h26M14 50h18M8 59h14"/>
+      <path stroke="#a8baff" stroke-width="3" d="M6 40h7m5 0h24"/>
+    </g>
+    <g transform="matrix(1 -.5 0 1 82 43)" stroke="#73f3bf">
+      <path fill="#0a3543" d="M0 0H50V72H0ZM0 12H50"/>
+      <path d="M0 0-6-6H44L50 0M-6-6V66L0 72"/>
+      <path stroke-width="3" stroke="#50bed8" d="M6 6h3m3 0h3m3 0h3M8 22h22M14 30h26M14 59h16"/>
+      <path stroke-width="3" d="M5 40h8m-4-4v8m9-4h24M18 49h16"/>
+    </g>
+  </g>
+</svg>
