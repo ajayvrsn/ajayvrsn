@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<table>
-<tr>
-<td valign="top"><img src="./assets/your-photo-animated.gif" width="420" alt="Ajay Varsan's portrait assembling from colorful star-shaped pixels" /></td>
-<td valign="top"><img src="./stats.svg" width="420" alt="Ajay's AI/ML and full-stack development profile and all-time GitHub contribution total" /></td>
-</tr>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="./assets/your-photo-animated.gif" width="100%" alt="Ajay Varsan's portrait assembling from colorful star-shaped pixels" /></td>
+    <td width="50%" align="center" valign="top"><img src="./stats.svg" width="100%" alt="Ajay's AI/ML and full-stack development profile and all-time GitHub contribution total" /></td>
+  </tr>
 </table>
 
 <p>
@@ -22,10 +22,10 @@
 
 ## <img src="./assets/wireframe/section.svg" width="28" alt="" /> About me
 
-I'm **Ajay Varsan**, an AI/ML and full-stack developer based in **Tamil Nadu, India**. I build web apps and tools that help developers review code, plan sprints and search their documents. I like working across the stack, from the data model and API to the interface people use.
+I'm **Ajay Varsan**, an AI/ML and Software Developer based in **Tamil Nadu, India**. I build web apps and tools that help developers review code, plan sprints and search their documents. I like working across the stack, from the data model and API to the interface people use.
 
 **Education** · B.Tech in Artificial Intelligence and Data Science<br />
-**Open to** · SDE, AI engineering, backend and full-stack roles
+**Open to** · SDE, FDE, AI engineering, backend and full-stack roles
 
 ## <img src="./assets/wireframe/section.svg" width="28" alt="" /> Featured projects
 
@@ -92,9 +92,11 @@ I'm **Ajay Varsan**, an AI/ML and full-stack developer based in **Tamil Nadu, In
 
 ## GitHub activity
 
-![Profile Views](https://komarev.com/ghpvc/?username=ajayvrsn&color=8B5CF6&style=for-the-badge&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/ajayvrsn?style=for-the-badge&color=7C3AED&labelColor=1a1a2e)
-![Stars](https://img.shields.io/github/stars/ajayvrsn?style=for-the-badge&color=A78BFA&labelColor=1a1a2e)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ajayvrsn&amp;color=8B5CF6&amp;style=for-the-badge&amp;label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/ajayvrsn?style=for-the-badge&amp;color=7C3AED&amp;labelColor=1a1a2e" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/ajayvrsn?style=for-the-badge&amp;color=A78BFA&amp;labelColor=1a1a2e" alt="Stars" />
+</p>
 
 ### Let's play Pac-Man
 
