@@ -34,15 +34,15 @@ I'm **Ajay Varsan**, an AI/ML and Software Developer based in **Tamil Nadu, Indi
     <td width="22%" align="center"><img src="./assets/wireframe/vectr.svg" width="152" alt="" /></td>
     <td>
       <h3><a href="https://github.com/ajayvrsn/Project-Vectr">Vectr. ↗</a></h3>
-      Plan sprints, manage a backlog and track work on a Kanban board alongside API docs and database diagrams.
+      Plan sprints, manage a backlog and track work on a Kanban board alongside API docs and database diagrams. Still a prototype (Under progress).
       <p><sub>React · TypeScript · Node.js · Express · Tailwind CSS</sub></p>
     </td>
   </tr>
   <tr>
     <td align="center"><img src="./assets/wireframe/codesense.svg" width="152" alt="" /></td>
     <td>
-      <h3><a href="https://github.com/ajayvrsn/codesense-ai">CodeSense AI ↗</a></h3>
-      Gemini flags potential bugs and security issues. A side-by-side diff shows each suggested refactor next to the original code.
+      <h3><a href="https://github.com/ajayvrsn/Debugr">Debugr ↗</a></h3>
+      Gemini flags potential bugs and security issues. A side-by-side diff shows each suggested remarks next to the original code.
       <p><sub>React · TypeScript · Node.js · Express · PostgreSQL (Supabase) · Gemini API</sub></p>
     </td>
   </tr>
@@ -93,9 +93,9 @@ I'm **Ajay Varsan**, an AI/ML and Software Developer based in **Tamil Nadu, Indi
 ## GitHub activity
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ajayvrsn&amp;color=8B5CF6&amp;style=for-the-badge&amp;label=PROFILE+VIEWS" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/ajayvrsn?style=for-the-badge&amp;color=7C3AED&amp;labelColor=1a1a2e" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/ajayvrsn?style=for-the-badge&amp;color=A78BFA&amp;labelColor=1a1a2e" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=ajayvrsn&amp;color=77EFC5&amp;labelColor=071528&amp;style=for-the-badge&amp;label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/ajayvrsn?style=for-the-badge&amp;color=77EFC5&amp;labelColor=071528" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/ajayvrsn?style=for-the-badge&amp;color=77EFC5&amp;labelColor=071528" alt="Stars" />
 </p>
 
 ### Let's play Pac-Man
